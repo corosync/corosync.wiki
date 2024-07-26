@@ -31,6 +31,8 @@ The credits of the project are maintained in the [AUTHORS](https://github.com/co
 
 #### Bindings
 Corosync is C only API, but there exists bindings for other languages.
+* [rust-corosync]( https://crates.io/crates/rust-corosync) - Rust binding shipped with Corosync source code - can be enabled during compilation by `./configure --enable-rust-bindings`
+* [ocaml-corosync](https://ocaml.org/p/corosync/latest) - OCaml binding to Corosync
 * [Corosync/CPG implementation of jGCS - Group Communication Service](https://github.com/jopereira/jgcs/tree/master/jgcs-corosync) - Java using JNI
 
 #### Design
