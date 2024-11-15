@@ -1,6 +1,5 @@
 I am pleased to announce the latest maintenance release of Corosync
-3.1.9 is available immediately from the GitHub release section at https://github.com/corosync/corosync/releases or our website at
-http://build.clusterlabs.org/corosync/releases/.
+3.1.9 is available immediately from the GitHub release section at https://github.com/corosync/corosync/releases.
 
 This release contains mostly smaller bugfixes and improvements.
 
